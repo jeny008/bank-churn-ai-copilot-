@@ -1,0 +1,12 @@
+START HERE (Mac)
+1. Extract the ZIP.
+2. Open the extracted folder in VS Code.
+3. Open Terminal in this folder.
+4. Run:
+   chmod +x run_mac.sh
+   ./run_mac.sh
+5. First run downloads the public dataset and trains the models; wait until Streamlit prints its local URL.
+6. For Groq, copy .env.example to .env and add GROQ_API_KEY. The app also works without Groq.
+7. To run tests: pytest -q
+
+Important: public educational benchmark, not live/confidential bank data.
